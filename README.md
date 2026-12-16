@@ -2,6 +2,21 @@
 
 Boxing bracket and tournament advice service.
 
+## 저작권 / Copyright
+
+Copyright (c) 2026 LeeDoGwan. All rights reserved.
+
+이 프로젝트의 원본 소스 코드, 화면 디자인(UI), 문서, 설정, 데이터베이스 마이그레이션 및 테스트의
+저작권은 **LeeDoGwan 개인에게 있습니다.**
+
+LeeDoGwan의 사전 서면 허가 없이 위 저작물을 복제, 수정, 공개, 배포, 재허락, 판매하거나
+상업적으로 이용할 수 없습니다.
+
+제3자가 제공한 라이브러리, 프레임워크, 글꼴, 아이콘, 이미지 등은 각 권리자의 소유이며
+해당 자료의 라이선스 조건을 따릅니다.
+
+자세한 내용은 [LICENSE](LICENSE)와 [저작권 및 라이선스 정책](docs/copyright-and-licenses.md)을 참고하세요.
+
 ## Status
 
 Sprint 1 core backend flow and tournament schedule management are implemented.
@@ -47,6 +62,7 @@ Implemented core areas:
 - [Backend CI workflow](.github/workflows/backend-ci.yml)
 - [Frontend CI workflow](.github/workflows/frontend-ci.yml)
 - [Administrator audit log](docs/audit-log.md)
+- [Copyright and license policy](docs/copyright-and-licenses.md)
 - [Frontend README](front/README.md)
 
 ## Repository Layout
